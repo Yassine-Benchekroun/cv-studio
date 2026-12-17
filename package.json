@@ -1,0 +1,13 @@
+{
+  "name": "cv-studio",
+  "version": "1.0.0",
+  "description": "Fact-checked, one-page CV tailoring with fine-tuned open LLMs (Qwen3 14B + 4B) and a LaTeX form that never changes the design.",
+  "type": "module",
+  "private": true,
+  "bin": { "cv-tailor": "bin/cv-tailor.mjs" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "tailor": "node bin/cv-tailor.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

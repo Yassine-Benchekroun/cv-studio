@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "summary-1": "Final-year AI engineering student focused on computer vision and machine learning, turning models into complete applications."
+  },
+  "entries": [
+    { "id": "experience-1", "score": 10, "bullets": [
+      { "n": 0, "score": 10, "text": "" },
+      { "n": 2, "score": 8, "text": "Served the defect detector behind a FastAPI endpoint with Docker for the quality team." },
+      { "n": 1, "score": 7, "text": "" } ] },
+    { "id": "experience-2", "score": 4, "bullets": [ { "n": 1, "score": 4, "text": "" } ] },
+    { "id": "experience-3", "score": 2, "bullets": [ { "n": 0, "score": 2, "text": "" } ] },
+    { "id": "projects-1", "score": 10, "bullets": [
+      { "n": 0, "score": 10, "text": "" },
+      { "n": 1, "score": 7, "text": "Added test-time augmentation and a Streamlit viewer to inspect predictions." } ] },
+    { "id": "projects-2", "score": 6, "bullets": [ { "n": 0, "score": 6, "text": "" } ] },
+    { "id": "projects-4", "score": 5, "bullets": [ { "n": 0, "score": 5, "text": "Built an Arduino robot with infrared sensors, a tuned PID controller and real-time perception with YOLO." } ] }
+  ],
+  "skills": [
+    { "group": "skills-2", "items": ["PyTorch", "OpenCV", "NumPy", "pandas", "scikit-learn"] },
+    { "group": "skills-1", "items": ["Python", "C++", "SQL"] },
+    { "group": "skills-3", "items": ["FastAPI", "Docker", "Git"] }
+  ]
+}

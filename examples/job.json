@@ -1,0 +1,9 @@
+{
+  "position": "Machine Learning Intern (Computer Vision)",
+  "organization": "Example Robotics Lab",
+  "opportunity_type": "internship",
+  "city": "Paris",
+  "country": "France",
+  "requirements": ["Python", "PyTorch", "Experience with CNNs or detection models", "Git"],
+  "description": "We are looking for a machine learning intern to help train and evaluate computer vision models for robot perception. You will build data pipelines, train detection and keypoint models in PyTorch, and report results with clear metrics. Experience with OpenCV and deploying models behind a small API is a plus."
+}

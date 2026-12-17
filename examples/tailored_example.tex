@@ -1,0 +1,78 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage{fontspec}
+\usepackage[left=0.65in,right=0.65in,top=0.45in,bottom=0.45in]{geometry}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\definecolor{headblue}{RGB}{0, 102, 204}
+\pagestyle{empty}
+\newcommand{\cvsection}[1]{%
+  \vspace{10pt}\noindent{\normalsize\bfseries\color{headblue}\MakeUppercase{#1}}\\[-2pt]
+  {\color{headblue}\rule{\linewidth}{0.4pt}}\vspace{4pt}}
+\newcommand{\projectheading}[2]{%
+  \vspace{2pt}
+  {\small\textbf{#1}}\\[-1pt]
+  {\small\textit{#2}}\par
+}
+\newenvironment{projectblock}{\begin{samepage}}{\end{samepage}}
+\begin{document}
+\begin{center}
+    \textbf{\Huge \scshape Alex Martin} \\
+    alex.martin@example.com
+\end{center}
+
+\cvsection{Professional}
+\begin{itemize}
+  \item {\small\textbf{Profile:} Final-year AI engineering student focused on computer vision and machine learning, turning models into complete applications.}
+\end{itemize}
+
+\cvsection{Education}
+\begin{itemize}
+  \item {\small\textbf{Engineering Degree in Artificial Intelligence} \hfill 2022 -- 2027 \\
+  Example Institute of Technology \hfill Lyon, France}
+\end{itemize}
+
+\cvsection{Experience}
+
+\begin{projectblock}
+\projectheading{Machine Learning Intern -- Example Vision Labs}{Jun 2026 -- Aug 2026, Lyon, France}
+\begin{itemize}
+  \item {\small Trained a YOLOv8 defect detector on 12,000 factory images in PyTorch, raising mAP@0.5 from 0.71 to 0.83.}
+  \item {\small Served the defect detector behind a FastAPI endpoint with Docker for the quality team.}
+\end{itemize}
+\end{projectblock}
+
+\begin{projectblock}
+\projectheading{Teaching Assistant, Algorithms -- Example Institute of Technology}{Sep 2025 -- Jan 2026, Lyon, France}
+\begin{itemize}
+  \item {\small Wrote 12 autograded Python exercises used in the course.}
+\end{itemize}
+\end{projectblock}
+
+
+\cvsection{Key Academic \& Personal Projects}
+
+\begin{projectblock}
+\projectheading{Medical Image Segmentation}{Python, PyTorch, U-Net, OpenCV}
+\begin{itemize}
+  \item {\small Trained a U-Net to segment lungs in 800 chest X-rays, reaching a Dice score of 0.94.}
+  \item {\small Added test-time augmentation and a Streamlit viewer to inspect predictions.}
+\end{itemize}
+\end{projectblock}
+
+\begin{projectblock}
+\projectheading{Retrieval-Augmented Study Assistant}{Python, LangChain, FAISS, Ollama}
+\begin{itemize}
+  \item {\small Built a local question-answering assistant over 300 course PDFs with FAISS retrieval and a Llama model.}
+\end{itemize}
+\end{projectblock}
+
+
+\cvsection{Technical Skills}
+\begin{itemize}
+  \item {\small\textbf{Programming Languages:} Python, C++, SQL.}
+  \item {\small\textbf{AI \& Machine Learning:} PyTorch, OpenCV, NumPy, pandas, scikit-learn.}
+  \item {\small\textbf{Web \& Tools:} FastAPI, Docker, Git.}
+  \item {\small\textbf{Languages:} French (Native), English (Fluent), Spanish (Basic).}
+\end{itemize}
+
+\end{document}
